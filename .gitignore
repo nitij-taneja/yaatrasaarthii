@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Environment / secrets
+.env
+# env
+.env
+.env.*
+
+# old unused frontend
+client/
+
+# node
+node_modules/
+
+# large media
+public/sounds/mountain_winds.wav
+attached_assets/*.zip
+

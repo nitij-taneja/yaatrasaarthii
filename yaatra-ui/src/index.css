@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Uttarakhand Spiritual Orange-White Theme */
+    --background: 0 0% 100%;
+    --foreground: 20 14.3% 4.1%;
+
+    /* Primary: Sunset Orange */
+    --primary: 18 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-border: 18 100% 70%;
+
+    /* Secondary: Sacred Saffron */
+    --secondary: 30 100% 50%;
+    --secondary-foreground: 20 14.3% 4.1%;
+    --secondary-border: 30 100% 60%;
+
+    /* Accent: Golden Light */
+    --accent: 45 100% 65%;
+    --accent-foreground: 20 14.3% 4.1%;
+
+    /* Muted: Warm Cream */
+    --muted: 35 30% 96%;
+    --muted-foreground: 25 5.3% 44.7%;
+
+    /* Card: Pure White with warmth */
+    --card: 0 0% 100%;
+    --card-foreground: 20 14.3% 4.1%;
+    --card-border: 20 10% 90%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --destructive-border: 0 84.2% 70.2%;
+
+    /* Border */
+    --border: 20 10% 90%;
+
+    /* Input: Light background with dark text */
+    --input: 35 30% 96%;
+    --input-foreground: 20 14.3% 4.1%;
+
+    /* Ring */
+    --ring: 18 100% 60%;
+
+    /* Sidebar: Gradient Orange-Purple */
+    --sidebar-background: 25 95% 98%;
+    --sidebar-foreground: 20 14.3% 4.1%;
+    --sidebar-primary: 18 100% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 35 30% 96%;
+    --sidebar-accent-foreground: 20 14.3% 4.1%;
+    --sidebar-border: 20 20% 85%;
+    --sidebar-ring: 18 100% 60%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14.3% 4.1%;
+
+    /* Button & Badge */
+    --button-outline: 20 10% 90%;
+    --badge-outline: 20 10% 90%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Keep light theme only as per requirement */
+    --background: 0 0% 100%;
+    --foreground: 20 14.3% 4.1%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/30 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/50;
+  }
+}
+
+@layer utilities {
+  /* Gradient backgrounds */
+  .bg-spiritual-gradient {
+    background: linear-gradient(135deg, #ff9966 0%, #ff5e62 100%);
+  }
+
+  .bg-mountain-gradient {
+    background: linear-gradient(180deg, #fff8f0 0%, #ffe4cc 100%);
+  }
+
+  .bg-sunrise-gradient {
+    background: linear-gradient(90deg, #ff9966 0%, #ffb84d 50%, #a78bfa 100%);
+  }
+
+  /* Spiritual patterns */
+  .pattern-mandala {
+    background-image:
+      radial-gradient(circle at 20% 80%, rgba(255, 153, 102, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(167, 139, 250, 0.05) 0%, transparent 50%);
+  }
+
+  /* Hover effects */
+  .hover-elevate {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,153,102,0.3)];
+  }
+
+  /* Om symbol decoration */
+  .om-decoration::before {
+    content: 'ॐ';
+    @apply absolute -top-2 -left-2 text-primary/10 text-6xl font-bold;
+  }
+
+  /* Sacred divider */
+  .divider-sacred {
+    @apply relative;
+  }
+
+  .divider-sacred::after {
+    content: '';
+    @apply absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-0.5 bg-gradient-to-r from-transparent via-primary to-transparent;
+  }
+
+  /* Spiritual glow */
+  .spiritual-glow {
+    box-shadow:
+      0 0 20px rgba(255, 153, 102, 0.2),
+      0 0 40px rgba(255, 153, 102, 0.1);
+  }
+
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-pulse-soft {
+    animation: pulseSoft 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseSoft {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+
+  /* Mountain silhouette decoration */
+  .mountain-bg {
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40 L25 10 L50 25 L75 5 L100 40 Z' fill='%23ff9966' opacity='0.05'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: bottom;
+    background-size: 200px 40px;
+  }
+
+  /* Card enhancements */
+  .card-spiritual {
+    @apply bg-white border-orange-100 shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+
+  .card-spiritual::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-br from-orange-50/50 to-purple-50/50 rounded-lg opacity-0 transition-opacity duration-300;
+  }
+
+  .card-spiritual:hover::before {
+    @apply opacity-100;
+  }
+}
+
+/* Typography enhancements */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-semibold text-foreground;
+}
+
+/* Focus styles */
+*:focus-visible {
+  @apply outline-none ring-2 ring-primary ring-offset-2;
+}
+
+/* Selection */
+::selection {
+  @apply bg-primary/20 text-foreground;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
+}

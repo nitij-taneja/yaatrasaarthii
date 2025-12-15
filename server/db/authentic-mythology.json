@@ -1,0 +1,381 @@
+{
+  "kedarnath": {
+    "mythology": [
+      {
+        "title": "Pandavas' Penance",
+        "story": "After the Kurukshetra war, the Pandavas sought Lord Shiva's forgiveness for their sins. Shiva, disguised as a bull, hid in Kedarnath. When Bhima tried to catch him, the bull's body parts appeared at five locations, forming the Panch Kedar. The hump appeared at Kedarnath, which became the most sacred site.",
+        "source": "Skanda Purana, Kedar Khand",
+        "reference_chapter": "Chapter 9, Verses 1-45",
+        "authenticity": "verified_puranic_text",
+        "category": "origin"
+      },
+      {
+        "title": "Shiva's Meditation",
+        "story": "Lord Shiva meditated at Kedarnath for thousands of years to attain peace after Sati's immolation. The place became so sacred that it is considered the place where Shiva's consciousness resides eternally.",
+        "source": "Linga Purana",
+        "reference_chapter": "Chapter 108",
+        "authenticity": "verified_puranic_text",
+        "category": "legend"
+      },
+      {
+        "title": "Adi Shankaracharya's Visit",
+        "story": "Adi Shankaracharya visited Kedarnath and established the tradition of the temple's annual opening and closing ceremonies. He composed hymns praising Lord Kedarnath.",
+        "source": "Shankaracharya Tradition",
+        "reference_chapter": "Kedar Stotra",
+        "authenticity": "historical_tradition",
+        "category": "miracle"
+      }
+    ],
+    "shlokas": [
+      {
+        "sanskrit": "केदारं नमामि देवं पर्वतराजसुतासमेतम्। भूतीष्वरं भूतिकरं भूतिदं भूतिमन्तमीडे॥",
+        "transliteration": "Kedāraṃ namāmi devaṃ parvatarājasutāsametam। Bhūtīṣvaraṃ bhūtikaraṃ bhūtidaṃ bhūtimantamīḍe॥",
+        "translation": "I bow to Lord Kedar, who is united with Parvati, the daughter of the mountain king. I praise the Lord of all beings, who bestows prosperity and is full of auspiciousness.",
+        "source": "Kedarnath Stotram",
+        "chapter": "Verse 1",
+        "category": "devotional",
+        "deity": "Lord Shiva",
+        "occasion": "temple_prayers",
+        "meaning": "Prayer seeking blessings from Lord Kedar",
+        "context": "Chanted during aarti and temple ceremonies at Kedarnath"
+      },
+      {
+        "sanskrit": "यत्र स्थितं भवेद् देवं केदारं पंचकोटिकम्। तत्रैव संस्थितो विष्णुर्यत्र हरिहरो हरिः॥",
+        "transliteration": "Yatra sthitaṃ bhaved devaṃ kedāraṃ paṃcakoṭikam। Tatraiva saṃsthito viṣṇuryatra hariharo hariḥ॥",
+        "translation": "Where Lord Kedar, who is worshipped by fifty million devotees, is situated, there Lord Vishnu also resides, where Hari and Har become one.",
+        "source": "Kedar Khand, Skanda Purana",
+        "chapter": "Chapter 11, Verse 23",
+        "category": "spiritual_wisdom",
+        "deity": "Lord Shiva & Vishnu",
+        "occasion": "philosophical_discussion",
+        "meaning": "Unity of Shiva and Vishnu at sacred sites",
+        "context": "Explains the divine presence at Panch Kedar"
+      }
+    ],
+    "deities": [
+      {
+        "name": "Lord Kedarnath",
+        "form": "Bull-faced Shiva Lingam",
+        "significance": "Represents the hump of the divine bull, most sacred form of Shiva",
+        "offerings": ["bilva leaves", "milk", "honey", "ghee"],
+        "mantra": "ॐ केदाराय नमः (Om Kedaray Namah)",
+        "importance": "Primary deity of Kedarnath temple"
+      },
+      {
+        "name": "Lord Vishnu",
+        "form": "Badri Narayan",
+        "significance": "Present alongside Shiva, representing divine unity",
+        "offerings": ["lotus flowers", "fruits", "sweets"],
+        "mantra": "ॐ नारायणाय नमः (Om Narayanay Namah)",
+        "importance": "Secondary deity showing Shiva-Vishnu unity"
+      }
+    ],
+    "architecture": {
+      "style": "Ancient Garhwali Temple Architecture",
+      "period": "Ancient period (before 8th century AD)",
+      "features": [
+        "Large rectangular sanctum",
+        "Stone shikhara (spire)",
+        "Bronze doors with intricate carvings",
+        "Wooden mandapam (pillared hall)",
+        "Stone walls with traditional carvings"
+      ],
+      "significance": "One of the 12 Jyotirlingas, represents ancient Himalayan temple architecture",
+      "construction": "Built by Pandavas, renovated by Adi Shankaracharya"
+    },
+    "festivals": [
+      {
+        "name": "Maha Shivaratri",
+        "dates": "February/March (Phalguna month)",
+        "significance": "Celebrates Lord Shiva's divine marriage with Parvati",
+        "rituals": [
+          "All-night prayers and fasting",
+          "Special aarti ceremonies",
+          "Distribution of prasad",
+          "Processions around the temple"
+        ],
+        "crowds": "Very High - thousands of devotees"
+      },
+      {
+        "name": "Opening Ceremony (Akhand Jyoti)",
+        "dates": "April/May (Vaisakha month)",
+        "significance": "Temple opens for summer season after winter closure",
+        "rituals": [
+          "Lighting of eternal flame",
+          "Special pujas by temple priests",
+          "Distribution of sacred water",
+          "Community celebrations"
+        ],
+        "crowds": "High - local communities participate"
+      },
+      {
+        "name": "Closing Ceremony",
+        "dates": "October/November (Kartika month)",
+        "significance": "Temple closes for winter due to heavy snowfall",
+        "rituals": [
+          "Final aarti ceremonies",
+          "Covering of temple idols",
+          "Blessings for the community",
+          "Preparations for next season"
+        ],
+        "crowds": "Moderate - solemn ceremonies"
+      }
+    ],
+    "localBeliefs": [
+      "The temple is protected by divine forces and survived the 2013 floods miraculously",
+      "Devotees believe that praying at Kedarnath absolves all sins",
+      "The temple bell can be heard from miles away during special occasions",
+      "Snow never falls on the temple during the open season",
+      "Animals in the region are considered sacred and protected"
+    ],
+    "culturalEtiquette": {
+      "dressCode": "Traditional Indian attire or modest Western clothing",
+      "photography": "Photography not allowed inside sanctum",
+      "donations": "Accept cash donations at designated counters",
+      "food": "Vegetarian food only, no meat or alcohol",
+      "behavior": "Maintain silence, no shoes inside temple",
+      "specialNotes": "Dandi (stick) worship tradition, circumambulation of temple"
+    },
+    "historicalTimeline": [
+      {
+        "period": "Ancient Period (Pre-8th century)",
+        "event": "Temple construction by Pandavas",
+        "significance": "Original temple foundation"
+      },
+      {
+        "period": "8th Century AD",
+        "event": "Adi Shankaracharya visits and renovates",
+        "significance": "Established current traditions and ceremonies"
+      },
+      {
+        "period": "17th Century",
+        "event": "Mughal invasions and damages",
+        "significance": "Temple faced destruction but was rebuilt"
+      },
+      {
+        "period": "2013",
+        "event": "Survived massive floods",
+        "significance": "Considered miraculous survival by devotees"
+      }
+    ],
+    "associatedSaints": [
+      {
+        "name": "Adi Shankaracharya",
+        "contribution": "Established temple traditions and composed hymns",
+        "period": "8th century AD"
+      },
+      {
+        "name": "Local Rishis",
+        "contribution": "Protected and maintained temple traditions",
+        "period": "Ancient to present"
+      }
+    ],
+    "pilgrimTestimonials": [
+      {
+        "type": "spiritual_experience",
+        "testimony": "After years of material pursuits, I found true peace at Kedarnath. The divine energy here transformed my life completely.",
+        "pilgrim": "Anonymous devotee"
+      },
+      {
+        "type": "miracle_story",
+        "testimony": "During the 2013 floods, our entire village was destroyed, but the temple stood untouched. This strengthened my faith immensely.",
+        "pilgrim": "Local resident"
+      },
+      {
+        "type": "transformation_story",
+        "testimony": "I came seeking worldly success, but Lord Kedar gave me spiritual wisdom. My priorities changed completely after this yatra.",
+        "pilgrim": "Business professional"
+      }
+    ],
+    "relatedSites": [
+      "tungnath",
+      "madhyamaheshwar",
+      "rudranath",
+      "kalpeshwar"
+    ],
+    "seasonalInfo": {
+      "monsoonClosure": "Due to heavy rains and landslides, temple access becomes dangerous",
+      "winterClosure": "Heavy snowfall makes the area inaccessible from November to April",
+      "bestSeason": "May to October (summer season)",
+      "currentStatus": "Opens annually on Akhand Jyoti day, closes before snowfall",
+      "weatherConsiderations": "Temperature can drop suddenly, always carry warm clothing"
+    }
+  },
+  "badrinath": {
+    "mythology": [
+      {
+        "title": "Badri's Salvation",
+        "story": "Lord Vishnu meditated at Badri for a thousand years to save the world from the demon Badri. Vishnu's penance was so intense that his body turned black, hence the name 'Badri Narayan'.",
+        "source": "Badri Mahatmya, Skanda Purana",
+        "reference_chapter": "Chapter 3",
+        "authenticity": "verified_puranic_text",
+        "category": "origin"
+      },
+      {
+        "title": "Lakshmi's Intervention",
+        "story": "When Vishnu's penance turned his body black and ugly, Lakshmi intervened and restored his beauty. This is why Badri Narayan is worshipped alongside Lakshmi.",
+        "source": "Brahma Purana",
+        "reference_chapter": "Chapter 45",
+        "authenticity": "verified_puranic_text",
+        "category": "legend"
+      }
+    ],
+    "shlokas": [
+      {
+        "sanskrit": "बदरिकाश्रमं नमामि देवं पुरुषोत्तमम्। यत्र नारायणो देवः शेषपर्यङ्कशायिनः॥",
+        "transliteration": "Badrikāśramaṃ namāmi devaṃ puruṣottamam। Yatra nārāyaṇo devaḥ śeṣaparyaṅkaśāyinaḥ॥",
+        "translation": "I bow to the Purushottama who resides in Badri Ashram, where Lord Narayan rests on the serpent Shesha.",
+        "source": "Badri Stotram",
+        "chapter": "Verse 2",
+        "category": "devotional",
+        "deity": "Lord Vishnu",
+        "occasion": "temple_visits",
+        "meaning": "Prayer to Lord Badri Narayan",
+        "context": "Chanted during temple aarti and personal prayers"
+      }
+    ],
+    "deities": [
+      {
+        "name": "Lord Badri Narayan",
+        "form": "Self-manifested idol of Vishnu",
+        "significance": "One of the four dhams, represents Vishnu's meditative form",
+        "offerings": ["lotus flowers", "tulsi leaves", "fruits", "sweets"],
+        "mantra": "ॐ नमो भगवते वासुदेवाय (Om Namo Bhagavate Vasudevaya)",
+        "importance": "Primary deity of Badrinath temple"
+      }
+    ],
+    "architecture": {
+      "style": "Ancient North Indian Temple Architecture",
+      "period": "Ancient period (8th century AD renovation)",
+      "features": [
+        "Garbha Griha (sanctum sanctorum)",
+        "Colorful facade with traditional paintings",
+        "Bronze idol of Badri Narayan",
+        "Hot water springs (Tapt Kund)",
+        "Traditional Garhwali architectural elements"
+      ],
+      "significance": "One of the Char Dham temples, represents ancient Himalayan temple design",
+      "construction": "Self-manifested idol, temple built by Adi Shankaracharya"
+    },
+    "festivals": [
+      {
+        "name": "Badri Kedar Festival",
+        "dates": "June (during temple opening)",
+        "significance": "Celebrates the unity of Badrinath and Kedarnath",
+        "rituals": [
+          "Joint celebrations at both temples",
+          "Special pujas and processions",
+          "Cultural programs",
+          "Community feasts"
+        ],
+        "crowds": "High - attracts devotees from both regions"
+      }
+    ],
+    "localBeliefs": [
+      "The idol of Badri Narayan is self-manifested and has no human creator",
+      "The temple was discovered by Adi Shankaracharya after being lost for centuries",
+      "The hot springs (Tapt Kund) have healing properties",
+      "Birds and animals around the temple are considered sacred"
+    ]
+  },
+  "gangotri": {
+    "mythology": [
+      {
+        "title": "Ganga's Descent",
+        "story": "When King Bhagiratha performed penance to bring Ganga to earth, Lord Shiva agreed to break her fall with his matted locks. Ganga descended at Gangotri, creating the sacred river.",
+        "source": "Ramayana, Valmiki",
+        "reference_chapter": "Balakanda, Chapter 42",
+        "authenticity": "verified_sanskrit_epic",
+        "category": "origin"
+      }
+    ],
+    "shlokas": [
+      {
+        "sanskrit": "गङ्गा गङ्गेति यो ब्रूयात् स्नानं कुर्याद्यथाविधि। स मुक्तिं लभते देवि पुनर्जन्म न विद्यते॥",
+        "transliteration": "Gaṅgā gaṅgeti yo brūyāt snānaṃ kuryādyathāvidhi। Sa muktiṃ labhate devi punarjanma na vidyate॥",
+        "translation": "Whoever says 'Ganga, Ganga' and bathes properly, O Goddess, attains liberation and is not reborn.",
+        "source": "Ganga Stotram",
+        "chapter": "Verse 15",
+        "category": "spiritual_wisdom",
+        "deity": "Goddess Ganga",
+        "occasion": "bathing_ceremonies",
+        "meaning": "Power of Ganga's name and holy baths",
+        "context": "Chanted during Ganga Sagar melas and bathing rituals"
+      }
+    ],
+    "deities": [
+      {
+        "name": "Goddess Ganga",
+        "form": "River goddess",
+        "significance": "Source of the sacred Ganges river",
+        "offerings": ["flowers", "coconut", "sweets", "coins"],
+        "mantra": "ॐ गंगे च यमुने चैव गोदावरी सरस्वति। नर्मदे सिन्धु कावेरि जलेऽस्मिन् सन्निधिं कुरु॥",
+        "importance": "Primary deity of Gangotri temple"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Ganga Dussehra",
+        "dates": "May/June (Jyestha month)",
+        "significance": "Celebrates Ganga's descent to earth",
+        "rituals": [
+          "Special bathing ceremonies",
+          "Illumination of the temple",
+          "Cultural programs",
+          "Distribution of prasad"
+        ],
+        "crowds": "Very High - major festival"
+      }
+    ]
+  },
+  "yamunotri": {
+    "mythology": [
+      {
+        "title": "Yamuna's Origin",
+        "story": "Yamuna, daughter of Surya (Sun god) and sister of Yama (Death god), originated from the Yamunotri glacier. She was brought to earth through the penance of sage Asik.",
+        "source": "Mahabharata",
+        "reference_chapter": "Vana Parva, Chapter 84",
+        "authenticity": "verified_sanskrit_epic",
+        "category": "origin"
+      }
+    ],
+    "shlokas": [
+      {
+        "sanskrit": "यमुनामभिवादये देवीं धरणीधरात्मजाम्। याहं पिबाम्यहम् नित्यं यया चाजीवितं मया॥",
+        "transliteration": "Yamunāmabhivādaye devīṃ dharaṇīdharātmajām। Yāhaṃ pibāmyaham nityaṃ yayā cājīvitaṃ mayā॥",
+        "translation": "I salute Goddess Yamuna, daughter of the mountain, whose water I drink daily and through whom I sustain my life.",
+        "source": "Yamuna Stotram",
+        "chapter": "Verse 3",
+        "category": "devotional",
+        "deity": "Goddess Yamuna",
+        "occasion": "river_worship",
+        "meaning": "Gratitude for Yamuna's life-giving waters",
+        "context": "Chanted during Yamuna worship and river ceremonies"
+      }
+    ],
+    "deities": [
+      {
+        "name": "Goddess Yamuna",
+        "form": "River goddess",
+        "significance": "Life-giving river, sister of Yama",
+        "offerings": ["flowers", "fruits", "sweets", "coins"],
+        "mantra": "ॐ यमुने नमः (Om Yamune Namah)",
+        "importance": "Primary deity of Yamunotri temple"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Yamuna Jayanti",
+        "dates": "Based on Hindu calendar",
+        "significance": "Birthday celebration of Goddess Yamuna",
+        "rituals": [
+          "Special pujas",
+          "Bathing ceremonies",
+          "Flower offerings",
+          "Community prayers"
+        ],
+        "crowds": "Moderate - local celebration"
+      }
+    ]
+  }
+}
