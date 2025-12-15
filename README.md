@@ -2,7 +2,8 @@
 
 <div align="center">
 
-![Yaatra Saarthi](https://img.shields.io/badge/Yaatra%20Saarthi-Spiritual%20Tourism-blue?style=for-the-badge&logo=react)
+![YaatraSaarthi](https://img.shields.io/badge/Yaatra%20Saarthi-Spiritual%20Tourism-blue?style=for-the-badge&logo=react)
+
 ![AI-Powered](https://img.shields.io/badge/AI--Powered-Intelligent%20Guidance-green?style=flat-square&logo=openai)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
